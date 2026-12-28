@@ -1,13 +1,13 @@
 # minecraftarkTEST1 for Minecraft Bedrock
 
-Newest version: **1.13.0 (test 10)**, for Bedrock 26.70 or newer.
+Newest version: **1.15.0 (test 11)**, for Bedrock 26.70 or newer.
 
 | Download | What it is |
 |---|---|
-| [minecraftarkTEST1.mcaddon](https://github.com/SayfElkousy/testing-ark-mod/releases/download/bedrock-test10/minecraftarkTEST1.mcaddon) | The mod pack for your own worlds |
-| [minecraftarkTEST1-Ragnarok.mcworld](https://github.com/SayfElkousy/testing-ark-mod/releases/download/bedrock-test10/minecraftarkTEST1-Ragnarok.mcworld) | The Ragnarok map with the mod included |
-| [minecraftarkTEST1-server.zip](https://github.com/SayfElkousy/testing-ark-mod/releases/download/bedrock-test10/minecraftarkTEST1-server.zip) | For a Bedrock server, normal worlds |
-| [minecraftarkTEST1-Ragnarok-server.zip](https://github.com/SayfElkousy/testing-ark-mod/releases/download/bedrock-test10/minecraftarkTEST1-Ragnarok-server.zip) | For a Bedrock server, Ragnarok map |
+| [minecraftarkTEST1.mcaddon](https://github.com/SayfElkousy/testing-ark-mod/releases/download/bedrock-test11/minecraftarkTEST1.mcaddon) | The mod pack for your own worlds |
+| [minecraftarkTEST1-Ragnarok.mcworld](https://github.com/SayfElkousy/testing-ark-mod/releases/download/bedrock-test11/minecraftarkTEST1-Ragnarok.mcworld) | The Ragnarok map with the mod included |
+| [minecraftarkTEST1-server.zip](https://github.com/SayfElkousy/testing-ark-mod/releases/download/bedrock-test11/minecraftarkTEST1-server.zip) | For a Bedrock server, normal worlds |
+| [minecraftarkTEST1-Ragnarok-server.zip](https://github.com/SayfElkousy/testing-ark-mod/releases/download/bedrock-test11/minecraftarkTEST1-Ragnarok-server.zip) | For a Bedrock server, Ragnarok map |
 
 What changed, and all earlier versions: [Releases](https://github.com/SayfElkousy/testing-ark-mod/releases)
 
